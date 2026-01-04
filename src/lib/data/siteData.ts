@@ -4,13 +4,13 @@ import type { TSiteData, TtwitterMetaData, TMetadataIcons } from "@/types";
 // in webmanifest, theme_color is the color of the app icon's background and
 export const siteData: TSiteData = {
 	favicon: "/favicon.svg", // .svg / .ico / .png
-	name: "Bunestro - Astro v5 Bun Starter",
-	shortName: "Bunestro",
-	publisher: "bunestro.ardastroid.com",
+	name: "LumenScreen - Turn monitors into studio lighting",
+	shortName: "LumenScreen",
+	publisher: "lumenscreen.vercel.app",
 	baseUrl: import.meta.env.SITE, // make sure to change the link in astro.config.mjs
 	description:
-		"Bunestro is a astro v5 starter template with tailwindcss, shadcn and some other cool feature that runs on bun or node",
-	ogImage: { src: "/ogImage.webp", alt: "Bunestro", width: 1200, height: 630 },
+		"LumenScreen is a tool that turns monitors into studio lighting",
+	ogImage: { src: "/ogImage.webp", alt: "LumenScreen", width: 1200, height: 630 },
 	metadata_color: {
 		light: "#3A86FF",
 		dark: "#3A86FF",
@@ -20,13 +20,18 @@ export const siteData: TSiteData = {
 		url: "https://github.com/ardzero/",
 	},
 	keywords: [
-		"Astro.build",
+		"LumenScreen",
+		"Studio Lighting",
+		"Monitor Lighting",
+		"Screen Lighting",
+		"Studio Lighting",
+		"Monitor Lighting",
+		"Screen Lighting",
+		"Studio Lighting",
+		"Monitor Lighting",
 		"React",
 		"Tailwind CSS",
 		"Bun",
-		"Shadcn UI",
-		"TypeScript",
-		"Zod",
 	],
 
 	robotsDefault: "index, follow", // { index: false, follow: false }
